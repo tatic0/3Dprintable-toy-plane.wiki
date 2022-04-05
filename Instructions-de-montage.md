@@ -1,6 +1,6 @@
 ## Matériaux nécessaires:
  * L'hélice
- * Vis M3x20 
+ * Vis à 6 pan creux M3x12
  * L'avion
  * Deux colliers de sérrage
 
